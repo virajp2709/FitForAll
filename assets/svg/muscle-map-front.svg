@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 420" width="280" height="420" role="img" aria-label="Anterior Human Muscle Map highlighting Pectorals">
+  <defs>
+    <filter id="muscleGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle body silhouette frame -->
+  <rect x="0" y="0" width="280" height="420" rx="16" fill="#0E1422"/>
+  <g stroke="#29354D" stroke-width="1.5" fill="#141B2D">
+    <!-- Head -->
+    <ellipse cx="140" cy="40" rx="22" ry="28"/>
+    <!-- Neck -->
+    <path d="M128 66 L152 66 L155 86 L125 86 Z"/>
+    <!-- Torso base -->
+    <path d="M92 92 Q140 82 188 92 L182 192 Q178 214 166 226 L114 226 Q102 214 98 192 Z"/>
+    <!-- Left Arm -->
+    <path d="M88 94 Q68 102 64 134 L54 198 Q50 220 56 238 L70 236 Q78 212 82 186 L92 132 Z"/>
+    <!-- Right Arm -->
+    <path d="M192 94 Q212 102 216 134 L226 198 Q230 220 224 238 L210 236 Q202 212 198 186 L188 132 Z"/>
+    <!-- Hands -->
+    <ellipse cx="60" cy="248" rx="9" ry="13"/>
+    <ellipse cx="220" cy="248" rx="9" ry="13"/>
+    <!-- Left Leg -->
+    <path d="M114 228 L138 228 L136 312 L130 378 L112 378 L106 312 Z"/>
+    <!-- Right Leg -->
+    <path d="M142 228 L166 228 L174 312 L168 378 L150 378 L144 312 Z"/>
+    <!-- Feet -->
+    <path d="M108 380 L132 380 L134 396 L102 396 Z"/>
+    <path d="M148 380 L172 380 L178 396 L146 396 Z"/>
+  </g>
+
+  <!-- Secondary Muscle Groups: Anterior Deltoids (Indigo #6366F1) -->
+  <g fill="#6366F1" fill-opacity="0.72" stroke="#818CF8" stroke-width="1">
+    <path d="M90 94 Q74 104 74 128 Q84 124 94 114 Z"/>
+    <path d="M190 94 Q206 104 206 128 Q196 124 186 114 Z"/>
+  </g>
+
+  <!-- Secondary Muscle Groups: Triceps / Inner Arms subtle -->
+  <g fill="#6366F1" fill-opacity="0.38" stroke="#6366F1" stroke-opacity="0.6" stroke-width="1">
+    <path d="M74 134 Q68 158 70 180 Q79 178 83 152 Z"/>
+    <path d="M206 134 Q212 158 210 180 Q201 178 197 152 Z"/>
+  </g>
+
+  <!-- PRIMARY Target Muscle: Pectorals (Emerald #00D9A5) -->
+  <g filter="url(#muscleGlow)" fill="#00D9A5" fill-opacity="0.92" stroke="#5FF7D2" stroke-width="1.2">
+    <!-- Left Pec -->
+    <path d="M138 100 Q116 98 98 106 Q95 128 105 138 Q123 142 138 134 Z"/>
+    <!-- Right Pec -->
+    <path d="M142 100 Q164 98 182 106 Q185 128 175 138 Q157 142 142 134 Z"/>
+  </g>
+
+  <!-- Subtle Abs outlines -->
+  <g fill="#1A233A" stroke="#29354D" stroke-width="1">
+    <rect x="122" y="144" width="16" height="17" rx="4"/>
+    <rect x="142" y="144" width="16" height="17" rx="4"/>
+    <rect x="122" y="165" width="16" height="17" rx="4"/>
+    <rect x="142" y="165" width="16" height="17" rx="4"/>
+    <rect x="124" y="186" width="14" height="16" rx="4"/>
+    <rect x="142" y="186" width="14" height="16" rx="4"/>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(18, 404)" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">
+    <circle cx="6" cy="-3" r="4.5" fill="#00D9A5"/>
+    <text x="16" y="1" fill="#CBD5E1">Primary: Pectorals</text>
+    <circle cx="142" cy="-3" r="4.5" fill="#6366F1"/>
+    <text x="152" y="1" fill="#CBD5E1">Secondary: Delts</text>
+  </g>
+</svg>

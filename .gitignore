@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+dist-ssr/
+
+# Environment variables & secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.secret
+client_secret*.json
+credentials*.json
+service-account*.json
+
+# Local tooling / deployment state
+.supabase/
+.vercel/
+.netlify/
+.vscode/
+.idea/
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

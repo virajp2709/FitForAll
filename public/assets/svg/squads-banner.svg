@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" role="img" aria-label="FitForAll Community Squads Banner Illustration">
+  <defs>
+    <radialGradient id="sqGlow1" cx="72%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#00D9A5" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sqBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#00D9A5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="220" rx="18" fill="#0E1526"/>
+  <rect width="640" height="220" rx="18" fill="url(#sqGlow1)"/>
+  <g stroke="#1E293B" stroke-width="0.8" opacity="0.5">
+    <path d="M80 0 L80 220 M160 0 L160 220 M240 0 L240 220 M320 0 L320 220 M400 0 L400 220 M480 0 L480 220 M560 0 L560 220"/>
+    <path d="M0 55 L640 55 M0 110 L640 110 M0 165 L640 165"/>
+  </g>
+  <!-- Orbit rings -->
+  <circle cx="465" cy="112" r="88" fill="none" stroke="#00D9A5" stroke-opacity="0.18" stroke-dasharray="6 6"/>
+  <circle cx="465" cy="112" r="56" fill="none" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.5"/>
+  <!-- Stylized Avatar Cluster -->
+  <g transform="translate(382, 82)">
+    <circle cx="0" cy="0" r="24" fill="#1E293B" stroke="#6366F1" stroke-width="2.5"/>
+    <circle cx="0" cy="-6" r="8" fill="#C7D2FE"/>
+    <path d="M-12 14 Q0 2 12 14" fill="#6366F1"/>
+  </g>
+  <g transform="translate(548, 86)">
+    <circle cx="0" cy="0" r="24" fill="#1E293B" stroke="#00D9A5" stroke-width="2.5"/>
+    <circle cx="0" cy="-6" r="8" fill="#99F6E4"/>
+    <path d="M-12 14 Q0 2 12 14" fill="#00D9A5"/>
+  </g>
+  <!-- Center Trophy Card -->
+  <g transform="translate(425, 58)">
+    <rect width="80" height="104" rx="16" fill="#141B2D" stroke="#00D9A5" stroke-width="1.8"/>
+    <path d="M26 28 H54 V46 Q54 62 40 62 Q26 62 26 46 Z" fill="#00D9A5" fill-opacity="0.2" stroke="#00D9A5" stroke-width="2.5"/>
+    <path d="M26 34 H18 Q18 48 26 48 M54 34 H62 Q62 48 54 48" fill="none" stroke="#00D9A5" stroke-width="2"/>
+    <rect x="36" y="62" width="8" height="12" fill="#00D9A5"/>
+    <rect x="24" y="74" width="32" height="7" rx="3.5" fill="#00D9A5"/>
+    <rect x="16" y="88" width="48" height="6" rx="3" fill="url(#sqBar)"/>
+  </g>
+  <!-- Floating Challenge Pill -->
+  <g transform="translate(362, 146)">
+    <rect width="128" height="40" rx="12" fill="#141B2D" stroke="#1E293B" stroke-width="1.5"/>
+    <circle cx="20" cy="20" r="8" fill="#00D9A5" fill-opacity="0.2" stroke="#00D9A5" stroke-width="1.5"/>
+    <path d="M16 20 L19 23 L25 16" fill="none" stroke="#00D9A5" stroke-width="2" stroke-linecap="round"/>
+    <rect x="36" y="13" width="76" height="6" rx="3" fill="#1E293B"/>
+    <rect x="36" y="13" width="60" height="6" rx="3" fill="#00D9A5"/>
+    <rect x="36" y="24" width="48" height="5" rx="2.5" fill="#64748B" opacity="0.6"/>
+  </g>
+  <!-- Decorative Dots -->
+  <circle cx="318" cy="54" r="4" fill="#00D9A5"/>
+  <circle cx="598" cy="48" r="5" fill="#6366F1"/>
+  <circle cx="594" cy="172" r="3.5" fill="#00D9A5"/>
+  <!-- Left subtle glow bars -->
+  <rect x="36" y="42" width="6" height="136" rx="3" fill="url(#sqBar)" opacity="0.8"/>
+</svg>

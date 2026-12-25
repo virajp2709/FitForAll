@@ -1,0 +1,90 @@
+{
+  "name": "FitForAll",
+  "version": "1.0.0",
+  "description": "100% free, ad-free, offline-first workout tracker and program builder design system tokens.",
+  "color": {
+    "background": {
+      "canvas": { "value": "#0B0F19", "description": "Deep navy-black primary app background" },
+      "surface": { "value": "#141B2D", "description": "Cards, sheets, modals, sidebar" },
+      "surfaceElevated": { "value": "#1A233A", "description": "Hovered cards, active pills, dropdowns" },
+      "glass": { "value": "rgba(20, 27, 45, 0.72)", "description": "Glassmorphic surface overlay with 16px backdrop blur" }
+    },
+    "brand": {
+      "primary": { "value": "#00D9A5", "description": "Emerald green primary CTA, active state, target muscles, success" },
+      "primaryHover": { "value": "#00F0B8", "description": "Primary hover/active highlight" },
+      "primaryMuted": { "value": "rgba(0, 217, 165, 0.14)", "description": "Subtle chip/badge fill" },
+      "secondary": { "value": "#6366F1", "description": "Indigo secondary accent, badges, secondary muscles, charts" },
+      "secondaryMuted": { "value": "rgba(99, 102, 241, 0.16)", "description": "Subtle secondary badge fill" }
+    },
+    "text": {
+      "heading": { "value": "#FFFFFF", "description": "Primary headings, key stats, active labels" },
+      "body": { "value": "#CBD5E1", "description": "Body copy, descriptions, table values" },
+      "muted": { "value": "#64748B", "description": "Captions, placeholders, timestamps, metadata" },
+      "onPrimary": { "value": "#06201A", "description": "High-contrast dark ink on emerald #00D9A5 buttons" }
+    },
+    "border": {
+      "default": { "value": "#1E293B", "description": "Standard card, divider, and input borders" },
+      "subtle": { "value": "rgba(255, 255, 255, 0.08)", "description": "Glassmorphic highlight border" },
+      "focus": { "value": "#00D9A5", "description": "Keyboard and input focus ring" }
+    },
+    "semantic": {
+      "success": { "value": "#00D9A5", "description": "Completed sets, streaks, synced status" },
+      "info": { "value": "#6366F1", "description": "Recommendations, community highlights" },
+      "warning": { "value": "#F59E0B", "description": "Offline queue pending sync, RPE 8-9" },
+      "danger": { "value": "#EF4444", "description": "End workout outline, delete account, destructive confirmation" },
+      "dangerMuted": { "value": "rgba(239, 68, 68, 0.14)", "description": "Destructive subtle hover background" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "display": ["Sora", "Inter", "system-ui", "sans-serif"],
+      "sans": ["Inter", "system-ui", "-apple-system", "sans-serif"],
+      "mono": ["JetBrains Mono", "Source Code Pro", "ui-monospace", "monospace"]
+    },
+    "fontSize": {
+      "hero": { "size": "3.5rem", "lineHeight": "1.08", "weight": "700", "letterSpacing": "-0.03em" },
+      "h1": { "size": "2rem", "lineHeight": "1.2", "weight": "700", "letterSpacing": "-0.025em" },
+      "h2": { "size": "1.5rem", "lineHeight": "1.28", "weight": "600", "letterSpacing": "-0.02em" },
+      "h3": { "size": "1.125rem", "lineHeight": "1.35", "weight": "600", "letterSpacing": "-0.01em" },
+      "body": { "size": "1rem", "lineHeight": "1.55", "weight": "400" },
+      "label": { "size": "0.875rem", "lineHeight": "1.4", "weight": "500" },
+      "caption": { "size": "0.75rem", "lineHeight": "1.4", "weight": "500", "letterSpacing": "0.02em" },
+      "metricLarge": { "size": "2.25rem", "lineHeight": "1.1", "weight": "700", "fontFamily": "mono" },
+      "metricInput": { "size": "1.75rem", "lineHeight": "1.1", "weight": "600", "fontFamily": "mono" }
+    }
+  },
+  "radius": {
+    "card": "16px",
+    "button": "12px",
+    "input": "12px",
+    "chip": "9999px",
+    "thumbnail": "12px",
+    "modal": "20px"
+  },
+  "spacing": {
+    "base": "4px",
+    "touchMin": "48px",
+    "touchLogger": "60px",
+    "cardPadding": "20px",
+    "cardPaddingLg": "24px",
+    "sidebarWidth": "248px",
+    "bottomNavHeight": "72px"
+  },
+  "shadow": {
+    "card": "0 8px 30px rgba(0, 0, 0, 0.35)",
+    "glowEmerald": "0 0 28px rgba(0, 217, 165, 0.25)",
+    "glowIndigo": "0 0 28px rgba(99, 102, 241, 0.22)"
+  },
+  "blur": {
+    "glass": "16px"
+  },
+  "pwa": {
+    "themeColor": "#0B0F19",
+    "backgroundColor": "#0B0F19",
+    "icons": [
+      { "src": "assets/pwa/icon-192.png", "sizes": "192x192", "type": "image/png" },
+      { "src": "assets/pwa/icon-512.png", "sizes": "512x512", "type": "image/png" },
+      { "src": "assets/pwa/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+  }
+}

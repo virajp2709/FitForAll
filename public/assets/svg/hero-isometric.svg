@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Isometric illustration of people tracking workouts in a modern gym">
+  <defs>
+    <radialGradient id="heroGlow1" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#00D9A5" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A243B"/>
+      <stop offset="100%" stop-color="#111829"/>
+    </linearGradient>
+    <linearGradient id="emGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9A5"/>
+      <stop offset="100%" stop-color="#5FF7D2"/>
+    </linearGradient>
+    <linearGradient id="inGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="800" height="450" rx="20" fill="#0B0F19"/>
+  <rect width="800" height="450" rx="20" fill="url(#heroGlow1)"/>
+
+  <!-- Subtle background grid -->
+  <g stroke="#1E293B" stroke-width="0.8" opacity="0.5">
+    <path d="M120 0 L120 450 M260 0 L260 450 M400 0 L400 450 M540 0 L540 450 M680 0 L680 450"/>
+    <path d="M0 90 L800 90 M0 180 L800 180 M0 270 L800 270 M0 360 L800 360"/>
+  </g>
+
+  <!-- Isometric Gym Floor Platform -->
+  <g transform="translate(400, 295)">
+    <polygon points="0,-105 268,0 0,105 -268,0" fill="url(#floorTop)" stroke="#26334D" stroke-width="2"/>
+    <polygon points="-268,0 0,105 0,126 -268,21" fill="#0F1626" stroke="#1E293B"/>
+    <polygon points="268,0 0,105 0,126 268,21" fill="#0B101D" stroke="#1E293B"/>
+    <!-- Rubber mat zones -->
+    <polygon points="-145,-12 -20,-62 105,-12 -20,38" fill="#0F172A" stroke="#00D9A5" stroke-opacity="0.3" stroke-width="1.2"/>
+    <polygon points="45,28 135,-8 205,20 115,56" fill="#0F172A" stroke="#6366F1" stroke-opacity="0.35" stroke-width="1.2"/>
+  </g>
+
+  <!-- Isometric Squat Rack (Back Left) -->
+  <g transform="translate(260, 178)">
+    <!-- Back & front uprights -->
+    <line x1="0" y1="0" x2="0" y2="95" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+    <line x1="56" y1="-22" x2="56" y2="73" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+    <line x1="38" y1="16" x2="38" y2="111" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+    <line x1="94" y1="-6" x2="94" y2="89" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+    <!-- Crossbar -->
+    <line x1="0" y1="6" x2="56" y2="-16" stroke="#00D9A5" stroke-width="4"/>
+    <line x1="38" y1="22" x2="94" y2="0" stroke="#00D9A5" stroke-width="4"/>
+    <line x1="0" y1="6" x2="38" y2="22" stroke="#334155" stroke-width="4"/>
+    <line x1="56" y1="-16" x2="94" y2="0" stroke="#334155" stroke-width="4"/>
+    <!-- Barbell racked -->
+    <line x1="12" y1="44" x2="116" y2="18" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="14" cy="44" rx="8" ry="18" fill="#1E293B" stroke="#00D9A5" stroke-width="2"/>
+    <ellipse cx="114" cy="18" rx="8" ry="18" fill="#1E293B" stroke="#00D9A5" stroke-width="2"/>
+  </g>
+
+  <!-- Stylized Dumbbell Rack (Right) -->
+  <g transform="translate(532, 278)">
+    <polygon points="0,12 52,-10 74,0 22,22" fill="#1E293B" stroke="#334155"/>
+    <rect x="6" y="16" width="6" height="22" fill="#334155"/>
+    <rect x="60" y="2" width="6" height="22" fill="#334155"/>
+    <g stroke="#CBD5E1" stroke-width="4" stroke-linecap="round">
+      <line x1="14" y1="8" x2="28" y2="2"/>
+      <line x1="34" y1="0" x2="48" y2="-6"/>
+    </g>
+    <circle cx="14" cy="8" r="5" fill="#6366F1"/>
+    <circle cx="28" cy="2" r="5" fill="#6366F1"/>
+    <circle cx="34" cy="0" r="5" fill="#00D9A5"/>
+    <circle cx="48" cy="-6" r="5" fill="#00D9A5"/>
+  </g>
+
+  <!-- Person 1 (Left, checking tablet) -->
+  <g transform="translate(348, 224)">
+    <!-- Shadow -->
+    <ellipse cx="0" cy="84" rx="22" ry="9" fill="#05080F" opacity="0.7"/>
+    <!-- Legs -->
+    <path d="M-8 46 L-12 80 L-2 82 L2 52" fill="#1E293B"/>
+    <path d="M6 46 L14 78 L22 76 L14 44" fill="#334155"/>
+    <!-- Torso -->
+    <path d="M-16 8 Q0 0 18 8 L14 48 L-12 48 Z" fill="url(#inGrad)"/>
+    <!-- Head -->
+    <circle cx="2" cy="-10" r="12" fill="#F1C2A6"/>
+    <path d="M-10 -12 Q2 -28 14 -12 Q10 -18 -2 -18 Z" fill="#1E293B"/>
+    <!-- Arms + Tablet -->
+    <path d="M12 14 L26 24 L18 32" fill="none" stroke="#F1C2A6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="20" y="16" width="22" height="16" rx="3" transform="rotate(-12 31 24)" fill="#0B0F19" stroke="#00D9A5" stroke-width="1.8"/>
+    <path d="M24 26 L29 22 L33 24 L38 19" fill="none" stroke="#00D9A5" stroke-width="1.5"/>
+  </g>
+
+  <!-- Person 2 (Center-Right, seated with laptop) -->
+  <g transform="translate(466, 232)">
+    <ellipse cx="0" cy="76" rx="26" ry="10" fill="#05080F" opacity="0.7"/>
+    <!-- Bench cube -->
+    <polygon points="-24,52 0,42 24,52 0,62" fill="#29354D" stroke="#334155"/>
+    <polygon points="-24,52 0,62 0,78 -24,68" fill="#141B2D"/>
+    <polygon points="24,52 0,62 0,78 24,68" fill="#0F172A"/>
+    <!-- Legs -->
+    <path d="M-8 44 L-22 66 L-12 72 L2 52" fill="#1E293B"/>
+    <path d="M8 44 L22 66 L12 72 L0 52" fill="#334155"/>
+    <!-- Torso -->
+    <path d="M-15 6 Q0 -2 15 6 L12 46 L-12 46 Z" fill="url(#emGrad)"/>
+    <!-- Head -->
+    <circle cx="0" cy="-12" r="12" fill="#9E6B4F"/>
+    <path d="M-12 -14 Q0 -28 12 -14 Q4 -20 -12 -14 Z" fill="#111827"/>
+    <!-- Laptop -->
+    <polygon points="-26,28 -4,18 14,28 -8,38" fill="#1E293B" stroke="#00D9A5" stroke-width="1.6"/>
+    <polygon points="-26,28 -26,10 -4,0 -4,18" fill="#0B0F19" stroke="#6366F1" stroke-width="1.6"/>
+    <line x1="-22" y1="16" x2="-8" y2="9" stroke="#00D9A5" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating Glass Card 1: Progress Chart (Top Right) -->
+  <g transform="translate(502, 54)" filter="url(#softGlow)">
+    <rect width="234" height="122" rx="16" fill="#141B2D" fill-opacity="0.86" stroke="#00D9A5" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="24" cy="26" r="6" fill="#00D9A5"/>
+    <rect x="40" y="21" width="84" height="9" rx="4.5" fill="#CBD5E1" opacity="0.85"/>
+    <rect x="180" y="18" width="36" height="15" rx="7.5" fill="#00D9A5" fill-opacity="0.2"/>
+    <path d="M22 92 L62 78 L98 84 L138 56 L176 62 L212 38" fill="none" stroke="#00D9A5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22 92 L62 78 L98 84 L138 56 L176 62 L212 38 L212 104 L22 104 Z" fill="#00D9A5" fill-opacity="0.14"/>
+    <circle cx="138" cy="56" r="4.5" fill="#FFFFFF" stroke="#00D9A5" stroke-width="2"/>
+    <circle cx="212" cy="38" r="5" fill="#00D9A5"/>
+  </g>
+
+  <!-- Floating Glass Card 2: Completed Set Badge (Top Left) -->
+  <g transform="translate(64, 72)">
+    <rect width="194" height="92" rx="16" fill="#141B2D" fill-opacity="0.86" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="34" cy="46" r="18" fill="#00D9A5" fill-opacity="0.18" stroke="#00D9A5" stroke-width="2"/>
+    <path d="M26 46 L32 52 L44 39" fill="none" stroke="#00D9A5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="64" y="28" width="96" height="10" rx="5" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="64" y="46" width="68" height="8" rx="4" fill="#64748B" opacity="0.8"/>
+    <rect x="64" y="62" width="106" height="6" rx="3" fill="#1E293B"/>
+    <rect x="64" y="62" width="76" height="6" rx="3" fill="#00D9A5"/>
+  </g>
+
+  <!-- Floating Mini Card 3: Offline Sync Pill (Bottom Left) -->
+  <g transform="translate(94, 344)">
+    <rect width="166" height="44" rx="22" fill="#141B2D" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.5"/>
+    <circle cx="24" cy="22" r="6" fill="#00D9A5"/>
+    <rect x="40" y="17" width="98" height="10" rx="5" fill="#CBD5E1" opacity="0.85"/>
+  </g>
+
+  <!-- Decorative Accent Nodes -->
+  <circle cx="478" cy="116" r="4" fill="#6366F1"/>
+  <circle cx="286" cy="108" r="3.5" fill="#00D9A5"/>
+  <circle cx="678" cy="222" r="5" fill="#00D9A5" opacity="0.7"/>
+  <circle cx="144" cy="238" r="4" fill="#6366F1" opacity="0.7"/>
+</svg>

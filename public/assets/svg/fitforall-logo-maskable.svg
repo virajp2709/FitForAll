@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="FitForAll Maskable Icon">
+  <defs>
+    <radialGradient id="maskGlow" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#00D9A5" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mAccent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="48%" stop-color="#00D9A5"/>
+      <stop offset="100%" stop-color="#2FF5C6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed background for maskable safe-zone cropping -->
+  <rect width="512" height="512" fill="#0B0F19"/>
+  <rect width="512" height="512" fill="url(#maskGlow)"/>
+
+  <!-- Centered emblem scaled strictly inside the 80% safe zone (radius <= 204px) -->
+  <g transform="translate(256, 256) scale(0.68) translate(-256, -256)">
+    <rect x="78" y="206" width="24" height="100" rx="10" fill="#6366F1"/>
+    <rect x="110" y="180" width="32" height="152" rx="12" fill="url(#mAccent)"/>
+    <path d="M142 256 L192 256 L220 202 L254 316 L288 184 L322 256 L360 256 L422 178"
+          fill="none" stroke="url(#mAccent)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M366 176 L426 172 L420 232"
+          fill="none" stroke="#00D9A5" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

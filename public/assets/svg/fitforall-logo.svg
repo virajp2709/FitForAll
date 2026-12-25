@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="FitForAll Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111829"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="48%" stop-color="#00D9A5"/>
+      <stop offset="100%" stop-color="#2FF5C6"/>
+    </linearGradient>
+    <filter id="emeraldGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rounded Square Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <rect x="6" y="6" width="500" height="500" rx="108" fill="none" stroke="#1E293B" stroke-width="4"/>
+
+  <!-- Subtle Radial Ambient Glow -->
+  <circle cx="256" cy="256" r="170" fill="#00D9A5" opacity="0.06"/>
+  <circle cx="170" cy="300" r="110" fill="#6366F1" opacity="0.07"/>
+
+  <!-- Barbell Plates (Left) -->
+  <rect x="78" y="206" width="24" height="100" rx="10" fill="#6366F1"/>
+  <rect x="110" y="180" width="32" height="152" rx="12" fill="url(#accentGrad)"/>
+
+  <!-- Barbell Shaft + EKG Heartbeat + Upward Arrow -->
+  <g filter="url(#emeraldGlow)">
+    <path d="M142 256 L192 256 L220 202 L254 316 L288 184 L322 256 L360 256 L422 178"
+          fill="none"
+          stroke="url(#accentGrad)"
+          stroke-width="26"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+    <!-- Upward Arrow Head -->
+    <path d="M366 176 L426 172 L420 232"
+          fill="none"
+          stroke="#00D9A5"
+          stroke-width="26"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+  </g>
+</svg>

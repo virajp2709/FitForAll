@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="FitForAll System Architecture Diagram">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="cardTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#141B2D"/>
+    </linearGradient>
+    <linearGradient id="emeraldEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9A5"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <marker id="arrowEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#00D9A5"/>
+    </marker>
+    <marker id="arrowIn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6366F1"/>
+    </marker>
+    <pattern id="isoGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#isoGrid)"/>
+
+  <!-- Header -->
+  <text x="56" y="64" font-family="Sora, Inter, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">FitForAll — System Architecture</text>
+  <text x="56" y="92" font-family="Inter, sans-serif" font-size="14" fill="#94A3B8">Offline-First Progressive Web App  ·  React + Tailwind  ·  IndexedDB  ·  Supabase (PostgreSQL + Auth + Edge Functions)</text>
+
+  <!-- Layer Zone Backgrounds -->
+  <rect x="48" y="132" width="356" height="516" rx="20" fill="#141B2D" fill-opacity="0.55" stroke="#1E293B" stroke-dasharray="6 6"/>
+  <text x="72" y="164" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#00D9A5">01 · CLIENT / EDGE CDN</text>
+
+  <rect x="456" y="132" width="408" height="516" rx="20" fill="#141B2D" fill-opacity="0.55" stroke="#1E293B" stroke-dasharray="6 6"/>
+  <text x="480" y="164" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#00D9A5">02 · SUPABASE BACKEND</text>
+
+  <rect x="916" y="132" width="316" height="516" rx="20" fill="#141B2D" fill-opacity="0.55" stroke="#1E293B" stroke-dasharray="6 6"/>
+  <text x="940" y="164" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#6366F1">03 · EXTERNAL INTEGRATIONS</text>
+
+  <!-- Isometric 3D Box Helper: Vercel/Netlify Hosting -->
+  <g transform="translate(82, 200)">
+    <polygon points="0,16 144,0 288,16 144,32" fill="#1F2B44" stroke="#00D9A5" stroke-width="1.5"/>
+    <polygon points="0,16 144,32 144,116 0,100" fill="#141B2D" stroke="#1E293B" stroke-width="1.2"/>
+    <polygon points="288,16 144,32 144,116 288,100" fill="#101727" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="144" y="62" text-anchor="middle" font-family="Sora, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">React 19 PWA</text>
+    <text x="144" y="84" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#CBD5E1">Tailwind CSS · Service Worker</text>
+    <text x="144" y="102" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#00D9A5">Vercel / Netlify Edge</text>
+  </g>
+
+  <!-- React Query Sync Engine -->
+  <g transform="translate(82, 356)">
+    <rect x="0" y="0" width="288" height="96" rx="14" fill="url(#cardTop)" stroke="#00D9A5" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="144" y="34" text-anchor="middle" font-family="Sora, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">React Query + Sync Engine</text>
+    <text x="144" y="56" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#CBD5E1">Optimistic UI · Retry Queue</text>
+    <text x="144" y="76" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#94A3B8">online / reconnect listener</text>
+  </g>
+
+  <!-- IndexedDB Offline Store -->
+  <g transform="translate(82, 500)">
+    <polygon points="0,16 144,0 288,16 144,32" fill="#1F2B44" stroke="#6366F1" stroke-width="1.5"/>
+    <polygon points="0,16 144,32 144,108 0,92" fill="#141B2D" stroke="#1E293B"/>
+    <polygon points="288,16 144,32 144,108 288,92" fill="#101727" stroke="#1E293B"/>
+    <text x="144" y="60" text-anchor="middle" font-family="Sora, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">IndexedDB</text>
+    <text x="144" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#CBD5E1">Offline Workout Logs &amp; Cache</text>
+  </g>
+
+  <!-- Supabase Auth -->
+  <g transform="translate(492, 200)">
+    <rect x="0" y="0" width="336" height="92" rx="14" fill="url(#cardTop)" stroke="#00D9A5" stroke-width="1.5"/>
+    <circle cx="30" cy="46" r="14" fill="#00D9A5" fill-opacity="0.16" stroke="#00D9A5"/>
+    <text x="58" y="38" font-family="Sora, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Supabase Auth (JWT + Guest)</text>
+    <text x="58" y="60" font-family="Inter, sans-serif" font-size="12" fill="#CBD5E1">OAuth, Email Magic Link &amp; Anonymous</text>
+    <text x="58" y="78" font-family="JetBrains Mono, monospace" font-size="11" fill="#00D9A5">auth.uid() -&gt; RLS policies</text>
+  </g>
+
+  <!-- Supabase Edge Functions -->
+  <g transform="translate(492, 326)">
+    <rect x="0" y="0" width="336" height="96" rx="14" fill="url(#cardTop)" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="168" y="34" text-anchor="middle" font-family="Sora, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Edge Functions (Deno)</text>
+    <text x="168" y="56" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#CBD5E1">JSON / CSV Export · Streak Aggregator</text>
+    <text x="168" y="76" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#818CF8">POST /functions/v1/sync-batch</text>
+  </g>
+
+  <!-- Supabase PostgreSQL 3D Box -->
+  <g transform="translate(492, 466)">
+    <polygon points="0,18 168,0 336,18 168,36" fill="#1F2B44" stroke="#00D9A5" stroke-width="1.8"/>
+    <polygon points="0,18 168,36 168,142 0,124" fill="#141B2D" stroke="#00D9A5" stroke-opacity="0.5"/>
+    <polygon points="336,18 168,36 168,142 336,124" fill="#101727" stroke="#00D9A5" stroke-opacity="0.5"/>
+    <text x="168" y="68" text-anchor="middle" font-family="Sora, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">PostgreSQL + RLS</text>
+    <text x="168" y="92" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#CBD5E1">profiles · exercises · programs</text>
+    <text x="168" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#00D9A5">workout_logs · squads · squad_members</text>
+  </g>
+
+  <!-- External: YouTube -->
+  <g transform="translate(946, 224)">
+    <rect x="0" y="0" width="256" height="106" rx="14" fill="url(#cardTop)" stroke="#6366F1" stroke-width="1.4"/>
+    <text x="128" y="38" text-anchor="middle" font-family="Sora, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">YouTube Embeds</text>
+    <text x="128" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#CBD5E1">Privacy-enhanced form demo</text>
+    <text x="128" y="82" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#818CF8">youtube-nocookie.com</text>
+  </g>
+
+  <!-- External: ExRx.net -->
+  <g transform="translate(946, 378)">
+    <rect x="0" y="0" width="256" height="106" rx="14" fill="url(#cardTop)" stroke="#6366F1" stroke-width="1.4"/>
+    <text x="128" y="38" text-anchor="middle" font-family="Sora, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">ExRx.net Reference</text>
+    <text x="128" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#CBD5E1">Muscle taxonomy &amp; cues</text>
+    <text x="128" y="82" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#818CF8">Biomechanics Metadata</text>
+  </g>
+
+  <!-- Zero-Cost Open Source Badge -->
+  <g transform="translate(946, 526)">
+    <rect x="0" y="0" width="256" height="86" rx="14" fill="#00D9A5" fill-opacity="0.1" stroke="#00D9A5" stroke-width="1.2"/>
+    <text x="128" y="34" text-anchor="middle" font-family="Sora, sans-serif" font-size="14" font-weight="700" fill="#00D9A5">100% Free Forever Stack</text>
+    <text x="128" y="56" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#CBD5E1">Zero Paywalls · Zero Ads</text>
+    <text x="128" y="74" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#94A3B8">Open JSON/CSV Portability</text>
+  </g>
+
+  <!-- Connection Lines -->
+  <line x1="226" y1="316" x2="226" y2="352" stroke="#00D9A5" stroke-width="2.5" marker-end="url(#arrowEm)" marker-start="url(#arrowEm)"/>
+  <line x1="226" y1="452" x2="226" y2="496" stroke="#6366F1" stroke-width="2.5" marker-end="url(#arrowIn)" marker-start="url(#arrowIn)"/>
+
+  <!-- Client to Supabase Auth / Edge / Postgres -->
+  <path d="M370 250 L486 246" fill="none" stroke="#00D9A5" stroke-width="2.5" marker-end="url(#arrowEm)"/>
+  <text x="428" y="238" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#00D9A5">HTTPS/JWT</text>
+
+  <path d="M370 404 L486 376" fill="none" stroke="#00D9A5" stroke-width="2.5" marker-end="url(#arrowEm)"/>
+  <text x="428" y="376" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#00D9A5">Batch Sync</text>
+
+  <path d="M370 424 L430 424 L430 554 L486 554" fill="none" stroke="#00D9A5" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrowEm)"/>
+  <text x="430" y="576" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#94A3B8">REST / WS</text>
+
+  <!-- Internal Supabase lines -->
+  <line x1="660" y1="292" x2="660" y2="322" stroke="#00D9A5" stroke-width="2" marker-end="url(#arrowEm)"/>
+  <line x1="660" y1="422" x2="660" y2="462" stroke="#00D9A5" stroke-width="2" marker-end="url(#arrowEm)"/>
+
+  <!-- Client / Backend to External -->
+  <path d="M370 220 C440 160, 880 160, 940 264" fill="none" stroke="#6366F1" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowIn)"/>
+  <path d="M828 378 L940 426" fill="none" stroke="#6366F1" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowIn)"/>
+
+  <!-- Footer -->
+  <text x="56" y="688" font-family="JetBrains Mono, monospace" font-size="11" fill="#64748B">FitForAll Visual Design System · Step 14 · Vector Isometric Architecture</text>
+  <rect x="1060" y="676" width="14" height="6" rx="3" fill="#00D9A5"/>
+  <text x="1082" y="684" font-family="Inter, sans-serif" font-size="11" fill="#CBD5E1">Primary Sync Flow</text>
+  <rect x="1060" y="692" width="14" height="6" rx="3" fill="#6366F1"/>
+  <text x="1082" y="700" font-family="Inter, sans-serif" font-size="11" fill="#CBD5E1">External / Offline</text>
+</svg>

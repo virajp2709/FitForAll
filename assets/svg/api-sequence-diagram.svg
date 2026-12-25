@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="FitForAll API Flow Sequence Diagram">
+  <defs>
+    <marker id="seqEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#00D9A5"/>
+    </marker>
+    <marker id="seqIn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6366F1"/>
+    </marker>
+    <marker id="seqWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#0B0F19"/>
+  <text x="52" y="56" font-family="Sora, Inter, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">FitForAll — API &amp; Offline Sync Sequence</text>
+  <text x="52" y="82" font-family="Inter, sans-serif" font-size="13" fill="#94A3B8">Logging workout_logs online vs. offline queue via IndexedDB · RLS enforcement · Idempotent upsert on reconnect</text>
+
+  <!-- Lifelines -->
+  <g font-family="Sora, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <rect x="64" y="114" width="180" height="48" rx="12" fill="#141B2D" stroke="#00D9A5" stroke-width="1.5"/>
+    <text x="154" y="143" fill="#FFFFFF">React PWA Client</text>
+    <line x1="154" y1="162" x2="154" y2="656" stroke="#1E293B" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <rect x="334" y="114" width="180" height="48" rx="12" fill="#141B2D" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="424" y="143" fill="#FFFFFF">IndexedDB Queue</text>
+    <line x1="424" y1="162" x2="424" y2="656" stroke="#1E293B" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <rect x="604" y="114" width="180" height="48" rx="12" fill="#141B2D" stroke="#00D9A5" stroke-width="1.5"/>
+    <text x="694" y="143" fill="#FFFFFF">Supabase API / Auth</text>
+    <line x1="694" y1="162" x2="694" y2="656" stroke="#1E293B" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <rect x="874" y="114" width="150" height="48" rx="12" fill="#141B2D" stroke="#00D9A5" stroke-width="1.5"/>
+    <text x="949" y="143" fill="#FFFFFF">RLS Policy</text>
+    <line x1="949" y1="162" x2="949" y2="656" stroke="#1E293B" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <rect x="1084" y="114" width="144" height="48" rx="12" fill="#141B2D" stroke="#00D9A5" stroke-width="1.5"/>
+    <text x="1156" y="143" fill="#FFFFFF">PostgreSQL</text>
+    <line x1="1156" y1="162" x2="1156" y2="656" stroke="#1E293B" stroke-width="2" stroke-dasharray="6 6"/>
+  </g>
+
+  <!-- Active bars -->
+  <rect x="148" y="196" width="12" height="122" rx="4" fill="#00D9A5" fill-opacity="0.35"/>
+  <rect x="418" y="216" width="12" height="156" rx="4" fill="#6366F1" fill-opacity="0.45"/>
+  <rect x="148" y="400" width="12" height="232" rx="4" fill="#00D9A5" fill-opacity="0.45"/>
+  <rect x="688" y="418" width="12" height="184" rx="4" fill="#00D9A5" fill-opacity="0.55"/>
+  <rect x="943" y="454" width="12" height="60" rx="4" fill="#00D9A5" fill-opacity="0.65"/>
+  <rect x="1150" y="514" width="12" height="68" rx="4" fill="#00D9A5" fill-opacity="0.8"/>
+
+  <!-- Group 1: Offline Logging -->
+  <rect x="48" y="182" width="490" height="150" rx="14" fill="#6366F1" fill-opacity="0.06" stroke="#6366F1" stroke-opacity="0.4" stroke-dasharray="5 5"/>
+  <rect x="62" y="192" width="170" height="22" rx="6" fill="#6366F1" fill-opacity="0.24"/>
+  <text x="72" y="207" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#C7D2FE">SCENARIO A · OFFLINE</text>
+
+  <line x1="160" y1="238" x2="412" y2="238" stroke="#6366F1" stroke-width="2.5" marker-end="url(#seqIn)"/>
+  <text x="286" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#FFFFFF">1. put(workout_logs JSON, status:'pending')</text>
+
+  <line x1="418" y1="286" x2="166" y2="286" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#seqWarn)"/>
+  <text x="286" y="278" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#FCD34D">2. Local ACK · UI shows "Saved offline"</text>
+
+  <!-- Reconnect Trigger -->
+  <rect x="74" y="346" width="224" height="32" rx="16" fill="#00D9A5" fill-opacity="0.14" stroke="#00D9A5"/>
+  <text x="186" y="366" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#00D9A5">window 'online' event fires</text>
+
+  <!-- Group 2: Sync & Write -->
+  <rect x="48" y="392" width="1194" height="248" rx="14" fill="#00D9A5" fill-opacity="0.04" stroke="#00D9A5" stroke-opacity="0.35" stroke-dasharray="5 5"/>
+  <rect x="62" y="402" width="218" height="22" rx="6" fill="#00D9A5" fill-opacity="0.18"/>
+  <text x="72" y="417" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#6EE7B7">SCENARIO B · SYNC ON RECONNECT</text>
+
+  <line x1="160" y1="440" x2="682" y2="440" stroke="#00D9A5" stroke-width="2.6" marker-end="url(#seqEm)"/>
+  <text x="424" y="432" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#FFFFFF">3. POST /rest/v1/workout_logs (JWT + UUID batch)</text>
+
+  <line x1="700" y1="472" x2="937" y2="472" stroke="#00D9A5" stroke-width="2.4" marker-end="url(#seqEm)"/>
+  <text x="818" y="464" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#CBD5E1">4. Verify auth.uid() = user_id</text>
+
+  <line x1="943" y1="504" x2="706" y2="504" stroke="#00D9A5" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#seqEm)"/>
+  <text x="818" y="496" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#00D9A5">5. Policy ALLOW</text>
+
+  <line x1="700" y1="534" x2="1144" y2="534" stroke="#00D9A5" stroke-width="2.6" marker-end="url(#seqEm)"/>
+  <text x="926" y="526" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#FFFFFF">6. INSERT ... ON CONFLICT (id) DO NOTHING</text>
+
+  <line x1="1150" y1="566" x2="706" y2="566" stroke="#00D9A5" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#seqEm)"/>
+  <text x="926" y="558" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#CBD5E1">7. 201 Created · rows committed</text>
+
+  <line x1="688" y1="596" x2="166" y2="596" stroke="#00D9A5" stroke-width="2.4" marker-end="url(#seqEm)"/>
+  <text x="424" y="588" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#00D9A5">8. Sync OK -&gt; React Query invalidates stats</text>
+
+  <line x1="160" y1="624" x2="412" y2="624" stroke="#6366F1" stroke-width="2" marker-end="url(#seqIn)"/>
+  <text x="286" y="616" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#C7D2FE">9. markSynced(ids) · clear pending</text>
+
+  <text x="52" y="692" font-family="JetBrains Mono, monospace" font-size="11" fill="#64748B">FitForAll Visual Design System · Step 16 · Idempotent UUID keys prevent duplicate sets on flaky gym Wi-Fi</text>
+</svg>

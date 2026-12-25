@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="FitForAll Database Entity Relationship Diagram">
+  <rect width="1280" height="720" fill="#0B0F19"/>
+  <text x="52" y="56" font-family="Sora, Inter, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">FitForAll — Database Schema (ERD)</text>
+  <text x="52" y="82" font-family="Inter, sans-serif" font-size="13" fill="#94A3B8">PostgreSQL (Supabase) · Crow's Foot Notation · Emerald = Primary Key (PK) · Indigo = Foreign Key (FK)</text>
+
+  <!-- Connector Paths (drawn beneath tables) -->
+  <!-- profiles 1 -> N programs -->
+  <path d="M312 220 L460 220" fill="none" stroke="#00D9A5" stroke-width="2.2"/>
+  <line x1="322" y1="212" x2="322" y2="228" stroke="#00D9A5" stroke-width="2"/>
+  <path d="M446 212 L460 220 L446 228" fill="none" stroke="#00D9A5" stroke-width="2"/>
+
+  <!-- profiles 1 -> N workout_logs -->
+  <path d="M180 356 L180 462 L460 462" fill="none" stroke="#00D9A5" stroke-width="2.2"/>
+  <line x1="172" y1="366" x2="188" y2="366" stroke="#00D9A5" stroke-width="2"/>
+  <path d="M446 454 L460 462 L446 470" fill="none" stroke="#00D9A5" stroke-width="2"/>
+
+  <!-- exercises 1 -> N workout_logs -->
+  <path d="M900 500 L772 500" fill="none" stroke="#6366F1" stroke-width="2.2"/>
+  <line x1="890" y1="492" x2="890" y2="508" stroke="#6366F1" stroke-width="2"/>
+  <path d="M786 492 L772 500 L786 508" fill="none" stroke="#6366F1" stroke-width="2"/>
+
+  <!-- programs 1 -> N workout_logs -->
+  <path d="M616 346 L616 404" fill="none" stroke="#00D9A5" stroke-width="2.2"/>
+  <line x1="608" y1="358" x2="624" y2="358" stroke="#00D9A5" stroke-width="2"/>
+  <path d="M608 392 L616 404 L624 392" fill="none" stroke="#00D9A5" stroke-width="2"/>
+
+  <!-- profiles 1 -> N squad_members -->
+  <path d="M312 162 L396 162 L396 116 L950 116 L950 144" fill="none" stroke="#6366F1" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M942 132 L950 144 L958 132" fill="none" stroke="#6366F1" stroke-width="2"/>
+
+  <!-- squads 1 -> N squad_members -->
+  <path d="M1070 318 L1070 282" fill="none" stroke="#00D9A5" stroke-width="2.2"/>
+  <line x1="1062" y1="308" x2="1078" y2="308" stroke="#00D9A5" stroke-width="2"/>
+  <path d="M1062 294 L1070 282 L1078 294" fill="none" stroke="#00D9A5" stroke-width="2"/>
+
+  <!-- TABLE: profiles -->
+  <g transform="translate(52, 134)">
+    <rect width="260" height="222" rx="12" fill="#FFFFFF" stroke="#00D9A5" stroke-width="2"/>
+    <rect width="260" height="38" rx="12" fill="#141B2D"/>
+    <rect y="24" width="260" height="14" fill="#141B2D"/>
+    <text x="16" y="25" font-family="Sora, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">profiles</text>
+    <text x="244" y="25" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#00D9A5">RLS</text>
+    <rect x="0" y="38" width="260" height="30" fill="#00D9A5" fill-opacity="0.16"/>
+    <text x="14" y="57" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#065F46">PK  id : uuid</text>
+    <text x="14" y="84" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    display_name : text</text>
+    <text x="14" y="108" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    avatar_url : text</text>
+    <text x="14" y="132" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    goal : text</text>
+    <text x="14" y="156" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    equipment : text[]</text>
+    <text x="14" y="180" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    reminder_time : time</text>
+    <text x="14" y="204" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#475569">    created_at : timestamptz</text>
+  </g>
+
+  <!-- TABLE: programs -->
+  <g transform="translate(460, 144)">
+    <rect width="312" height="202" rx="12" fill="#FFFFFF" stroke="#00D9A5" stroke-width="2"/>
+    <rect width="312" height="38" rx="12" fill="#141B2D"/>
+    <rect y="24" width="312" height="14" fill="#141B2D"/>
+    <text x="16" y="25" font-family="Sora, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">programs</text>
+    <text x="296" y="25" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#00D9A5">RLS</text>
+    <rect x="0" y="38" width="312" height="30" fill="#00D9A5" fill-opacity="0.16"/>
+    <text x="14" y="57" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#065F46">PK  id : uuid</text>
+    <text x="14" y="84" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#4338CA">FK  owner_id : uuid</text>
+    <text x="14" y="108" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    title : text</text>
+    <text x="14" y="132" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    schedule_json : jsonb</text>
+    <text x="14" y="156" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    is_public : boolean</text>
+    <text x="14" y="180" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#475569">    updated_at : timestamptz</text>
+  </g>
+
+  <!-- TABLE: workout_logs -->
+  <g transform="translate(460, 404)">
+    <rect width="312" height="252" rx="12" fill="#FFFFFF" stroke="#00D9A5" stroke-width="2"/>
+    <rect width="312" height="38" rx="12" fill="#141B2D"/>
+    <rect y="24" width="312" height="14" fill="#141B2D"/>
+    <text x="16" y="25" font-family="Sora, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">workout_logs</text>
+    <text x="296" y="25" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#00D9A5">SYNC</text>
+    <rect x="0" y="38" width="312" height="30" fill="#00D9A5" fill-opacity="0.16"/>
+    <text x="14" y="57" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#065F46">PK  id : uuid (client-gen)</text>
+    <text x="14" y="84" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#4338CA">FK  user_id : uuid</text>
+    <text x="14" y="108" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#4338CA">FK  program_id : uuid?</text>
+    <text x="14" y="132" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#4338CA">FK  exercise_id : uuid</text>
+    <text x="14" y="156" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    weight_kg : numeric</text>
+    <text x="14" y="180" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    reps : int · rpe : numeric</text>
+    <text x="14" y="204" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    set_number : int</text>
+    <text x="14" y="228" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#475569">    logged_at : timestamptz</text>
+  </g>
+
+  <!-- TABLE: squad_members -->
+  <g transform="translate(900, 144)">
+    <rect width="328" height="138" rx="12" fill="#FFFFFF" stroke="#6366F1" stroke-width="2"/>
+    <rect width="328" height="38" rx="12" fill="#141B2D"/>
+    <rect y="24" width="328" height="14" fill="#141B2D"/>
+    <text x="16" y="25" font-family="Sora, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">squad_members</text>
+    <rect x="0" y="38" width="328" height="30" fill="#00D9A5" fill-opacity="0.16"/>
+    <text x="14" y="57" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#065F46">PK  (squad_id, user_id)</text>
+    <text x="14" y="84" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#4338CA">FK  squad_id : uuid</text>
+    <text x="14" y="108" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#4338CA">FK  user_id : uuid · role : text</text>
+  </g>
+
+  <!-- TABLE: squads -->
+  <g transform="translate(900, 318)">
+    <rect width="328" height="132" rx="12" fill="#FFFFFF" stroke="#00D9A5" stroke-width="2"/>
+    <rect width="328" height="38" rx="12" fill="#141B2D"/>
+    <rect y="24" width="328" height="14" fill="#141B2D"/>
+    <text x="16" y="25" font-family="Sora, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">squads</text>
+    <rect x="0" y="38" width="328" height="30" fill="#00D9A5" fill-opacity="0.16"/>
+    <text x="14" y="57" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#065F46">PK  id : uuid</text>
+    <text x="14" y="84" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    name : text · avatar_url : text</text>
+    <text x="14" y="108" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    goal_tag : text · challenge : jsonb</text>
+  </g>
+
+  <!-- TABLE: exercises -->
+  <g transform="translate(900, 476)">
+    <rect width="328" height="180" rx="12" fill="#FFFFFF" stroke="#6366F1" stroke-width="2"/>
+    <rect width="328" height="38" rx="12" fill="#141B2D"/>
+    <rect y="24" width="328" height="14" fill="#141B2D"/>
+    <text x="16" y="25" font-family="Sora, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">exercises</text>
+    <text x="312" y="25" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#818CF8">PUBLIC</text>
+    <rect x="0" y="38" width="328" height="30" fill="#00D9A5" fill-opacity="0.16"/>
+    <text x="14" y="57" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#065F46">PK  id : uuid</text>
+    <text x="14" y="84" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    name : text · difficulty : text</text>
+    <text x="14" y="108" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    primary_muscle : text</text>
+    <text x="14" y="132" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    secondary_muscles : text[]</text>
+    <text x="14" y="156" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#1E293B">    equipment : text · video_url : text</text>
+  </g>
+
+  <text x="52" y="692" font-family="JetBrains Mono, monospace" font-size="11" fill="#64748B">FitForAll Visual Design System · Step 15 · Client-generated UUIDs enable conflict-free offline workout_logs upsert</text>
+</svg>

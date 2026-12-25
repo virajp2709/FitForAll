@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitForAll — Visual Design System & Asset Library</title>
+  <meta name="theme-color" content="#0B0F19" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/pwa/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <!-- Persistent Design System Sidebar -->
+    <aside class="sidebar">
+      <a class="brand" href="#foundations">
+        <img src="../assets/svg/fitforall-logo.svg" alt="FitForAll Logo" />
+        <div>
+          <span class="brand-name">FitForAll</span>
+          <span class="brand-tag">DESIGN SYSTEM v1.0</span>
+        </div>
+      </a>
+
+      <div class="nav-list">
+        <div class="nav-group-label">Core System</div>
+        <a class="nav-link active" href="#foundations"><span class="step-num">00</span>Tokens &amp; Type</a>
+        <a class="nav-link" href="#step-1"><span class="step-num">01</span>Logo + App Icon</a>
+
+        <div class="nav-group-label">Product Screens</div>
+        <a class="nav-link" href="#step-2"><span class="step-num">02</span>Landing / Hero</a>
+        <a class="nav-link" href="#step-3"><span class="step-num">03</span>Onboarding Wizard</a>
+        <a class="nav-link" href="#step-4"><span class="step-num">04</span>Dashboard / Home</a>
+        <a class="nav-link" href="#step-5"><span class="step-num">05</span>Live Workout Logger</a>
+        <a class="nav-link" href="#step-6"><span class="step-num">06</span>Exercise Library</a>
+        <a class="nav-link" href="#step-7"><span class="step-num">07</span>Exercise Detail</a>
+        <a class="nav-link" href="#step-8"><span class="step-num">08</span>Program Builder</a>
+        <a class="nav-link" href="#step-9"><span class="step-num">09</span>Progress Dashboard</a>
+        <a class="nav-link" href="#step-10"><span class="step-num">10</span>Squads / Community</a>
+        <a class="nav-link" href="#step-11"><span class="step-num">11</span>Profile &amp; Settings</a>
+
+        <div class="nav-group-label">Assets &amp; Architecture</div>
+        <a class="nav-link" href="#step-12"><span class="step-num">12</span>Empty States &amp; Art</a>
+        <a class="nav-link" href="#step-13"><span class="step-num">13</span>PWA Icons &amp; Splash</a>
+        <a class="nav-link" href="#step-14"><span class="step-num">14</span>System Architecture</a>
+        <a class="nav-link" href="#step-15"><span class="step-num">15</span>Database ERD</a>
+        <a class="nav-link" href="#step-16"><span class="step-num">16</span>API Flow Sequence</a>
+      </div>
+    </aside>
+
+    <!-- Main Canvas -->
+    <main class="main">
+      <!-- FOUNDATIONS -->
+      <section class="section" id="foundations">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">FOUNDATIONS · DARK-FIRST · FREE FOREVER</span>
+            <h2>FitForAll Visual Design System</h2>
+            <p>100% free, no-paywall, no-ad, offline-first PWA workout tracker built with React + Tailwind, IndexedDB, and Supabase.</p>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <a class="btn btn-ghost btn-sm" href="../design-tokens.json" target="_blank">design-tokens.json</a>
+            <a class="btn btn-ghost btn-sm" href="../tailwind.config.js" target="_blank">tailwind.config.js</a>
+            <a class="btn btn-primary btn-sm" href="../DESIGN_SYSTEM.md" target="_blank">DESIGN_SYSTEM.md</a>
+          </div>
+        </div>
+
+        <h3 style="margin-bottom:12px;">Color Palette (click swatch to copy)</h3>
+        <div class="grid-4" style="margin-bottom:28px;">
+          <div class="swatch" data-copy="#0B0F19"><div class="swatch-color" style="background:#0B0F19; border-bottom:1px solid #1E293B;"></div><div class="swatch-info"><div><span class="swatch-name">Canvas Navy</span><span class="swatch-hex">#0B0F19</span></div></div></div>
+          <div class="swatch" data-copy="#141B2D"><div class="swatch-color" style="background:#141B2D;"></div><div class="swatch-info"><div><span class="swatch-name">Surface Card</span><span class="swatch-hex">#141B2D</span></div></div></div>
+          <div class="swatch" data-copy="#00D9A5"><div class="swatch-color" style="background:#00D9A5;"></div><div class="swatch-info"><div><span class="swatch-name">Primary Emerald</span><span class="swatch-hex">#00D9A5</span></div></div></div>
+          <div class="swatch" data-copy="#6366F1"><div class="swatch-color" style="background:#6366F1;"></div><div class="swatch-info"><div><span class="swatch-name">Secondary Indigo</span><span class="swatch-hex">#6366F1</span></div></div></div>
+          <div class="swatch" data-copy="#FFFFFF"><div class="swatch-color" style="background:#FFFFFF;"></div><div class="swatch-info"><div><span class="swatch-name">Text Heading</span><span class="swatch-hex">#FFFFFF</span></div></div></div>
+          <div class="swatch" data-copy="#CBD5E1"><div class="swatch-color" style="background:#CBD5E1;"></div><div class="swatch-info"><div><span class="swatch-name">Text Body</span><span class="swatch-hex">#CBD5E1</span></div></div></div>
+          <div class="swatch" data-copy="#64748B"><div class="swatch-color" style="background:#64748B;"></div><div class="swatch-info"><div><span class="swatch-name">Text Muted</span><span class="swatch-hex">#64748B</span></div></div></div>
+          <div class="swatch" data-copy="#1E293B"><div class="swatch-color" style="background:#1E293B;"></div><div class="swatch-info"><div><span class="swatch-name">Border Default</span><span class="swatch-hex">#1E293B</span></div></div></div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="margin-bottom:14px;">Typography Scale</h3>
+            <div style="display:flex; flex-direction:column; gap:14px;">
+              <div><div class="muted" style="font-size:0.74rem;">DISPLAY · Sora 700 · -0.03em</div><div style="font-family:var(--font-display); font-size:2rem; font-weight:700; color:#fff;">FitForAll Tracker</div></div>
+              <div><div class="muted" style="font-size:0.74rem;">BODY · Inter 400 · 16px</div><div style="font-size:1rem; color:#CBD5E1;">Log lifts, build routines, track progress. Zero paywalls forever.</div></div>
+              <div><div class="muted" style="font-size:0.74rem;">DATA / METRICS · JetBrains Mono 700 (tabular-nums)</div><div class="mono" style="font-size:1.55rem; font-weight:700; color:#00D9A5;">100.0 kg × 8 reps · RPE 8.5 · 48,250 kg</div></div>
+            </div>
+          </div>
+          <div class="card">
+            <h3 style="margin-bottom:14px;">Components &amp; Touch Targets</h3>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+              <button class="btn btn-primary" type="button">Primary Emerald (12px)</button>
+              <button class="btn btn-ghost" type="button">Ghost Action</button>
+              <button class="btn btn-danger-outline" type="button">End Workout</button>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <span class="chip chip-emerald">Offline-first</span>
+              <span class="chip chip-indigo">Hypertrophy</span>
+              <span class="chip">Barbell</span>
+              <span class="chip">Min Target: 48px</span>
+              <span class="chip">Card Radius: 16px</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 1: LOGO + APP ICON -->
+      <section class="section" id="step-1">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 01 · 1:1 VECTOR + PNG</span>
+            <h2>Logo &amp; App Icon</h2>
+            <p>Barbell plates merging seamlessly with an EKG heartbeat pulse rising into an upward progress arrow.</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="../assets/svg/fitforall-logo.svg" target="_blank">Open SVG Source</a>
+        </div>
+        <div class="grid-3">
+          <div class="card" style="text-align:center;">
+            <img src="../assets/svg/fitforall-logo.svg" alt="FitForAll Vector Logo" style="width:168px; height:168px; margin:8px auto 14px; display:block;" />
+            <h4>Primary App Icon (SVG)</h4>
+            <p class="muted" style="font-size:0.84rem; margin:4px 0 0;">Deep navy #0B0F19 · Emerald #00D9A5 · Indigo #6366F1</p>
+          </div>
+          <div class="card" style="text-align:center; background:#F8FAFC; border-color:#CBD5E1;">
+            <img src="../assets/svg/fitforall-logo.svg" alt="FitForAll Logo on Light" style="width:168px; height:168px; margin:8px auto 14px; display:block; border-radius:36px;" />
+            <h4 style="color:#0F172A;">Light Surface Contrast</h4>
+            <p style="font-size:0.84rem; color:#475569; margin:4px 0 0;">Crisp edge border keeps shape on white launchers</p>
+          </div>
+          <div class="card" style="text-align:center;">
+            <img src="../assets/pwa/icon-maskable-512.png" alt="Maskable Safe Zone Icon" style="width:168px; height:168px; margin:8px auto 14px; display:block; border-radius:50%; border:2px dashed rgba(0,217,165,0.45);" />
+            <h4>Maskable Safe-Zone Preview</h4>
+            <p class="muted" style="font-size:0.84rem; margin:4px 0 0;">Scaled inside 80% inner circle for Android adaptive icons</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 2: LANDING / HERO -->
+      <section class="section" id="step-2">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 02 · 16:9 DESKTOP</span>
+            <h2>Landing / Hero Page</h2>
+            <p>High-contrast value proposition with guest-first entry, trust badges, and isometric gym illustration.</p>
+          </div>
+        </div>
+        <div class="frame-desktop">
+          <div class="frame-chrome">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="chrome-url">fitforall.app</span>
+          </div>
+          <div class="hero-grid">
+            <div>
+              <div style="display:flex; align-items:center; gap:10px; margin-bottom:20px;">
+                <img src="../assets/svg/fitforall-logo.svg" alt="" style="width:32px; height:32px;" />
+                <span style="font-family:var(--font-display); font-weight:700; color:#fff;">FitForAll</span>
+              </div>
+              <h1 class="hero-title">FitForAll</h1>
+              <p class="hero-sub">Log lifts, build routines, track progress. No paywalls. No ads. Forever.</p>
+              <div class="hero-cta-row">
+                <a class="btn btn-primary" href="#step-5">Start Logging (Guest)</a>
+                <a class="btn btn-ghost" href="#step-3">Create Account</a>
+              </div>
+              <div class="trust-row">
+                <span class="chip chip-emerald">Offline-first</span>
+                <span class="chip">Your data, your export</span>
+                <span class="chip chip-indigo">Community squads</span>
+              </div>
+            </div>
+            <div>
+              <img class="hero-art" src="../assets/svg/hero-isometric.svg" alt="Isometric illustration of athletes tracking workouts in a modern gym" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 3: ONBOARDING WIZARD -->
+      <section class="section" id="step-3">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 03 · 3-STEP INTERACTIVE FLOW</span>
+            <h2>Onboarding Wizard</h2>
+            <p>Click through Goal, Equipment, and Completion steps directly inside the mobile preview.</p>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn-ghost btn-sm" type="button" data-ob-jump="1">Step 1: Goal</button>
+            <button class="btn btn-ghost btn-sm" type="button" data-ob-jump="2">Step 2: Equipment</button>
+            <button class="btn btn-ghost btn-sm" type="button" data-ob-jump="3">Step 3: Ready</button>
+          </div>
+        </div>
+        <div class="grid-2" style="align-items:center;">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-body">
+              <div style="display:flex; justify-content:space-between; font-size:0.76rem;" class="muted">
+                <span id="obLabel">Step 1 of 3</span>
+                <span class="emerald mono" id="obPct">33%</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" id="obBar" style="width:33%;"></div></div>
+              <div id="obContent" style="display:flex; flex-direction:column; gap:10px; min-height:290px;"></div>
+              <div style="display:flex; gap:8px;">
+                <button class="btn btn-ghost btn-sm" id="obBack" type="button" style="flex:0 0 88px;">Back</button>
+                <button class="btn btn-primary btn-sm" id="obNext" type="button" style="flex:1;">Continue</button>
+              </div>
+            </div>
+          </div>
+          <div class="card" style="text-align:center;">
+            <img src="../assets/svg/onboarding-equipment.svg" alt="Onboarding Equipment Illustration" style="width:240px; max-width:100%; margin:0 auto 12px; display:block;" />
+            <h3>Equipment Spot Illustration</h3>
+            <p class="muted" style="font-size:0.9rem; margin:6px 0 0;">Pairs with checkbox selection for Barbell, Dumbbells, Kettlebells, and Bodyweight so the exercise library filters automatically.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 4: DASHBOARD / HOME -->
+      <section class="section" id="step-4">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 04 · DESKTOP + MOBILE RESPONSIVE</span>
+            <h2>Dashboard / Home</h2>
+            <p>Sticky greeting, horizontal stat chips, primary Today's Routine CTA, recent logs, and recommended programs.</p>
+          </div>
+        </div>
+        <div class="frame-desktop" style="margin-bottom:24px;">
+          <div class="frame-chrome">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="chrome-url">fitforall.app/dashboard</span>
+          </div>
+          <div class="dash-layout">
+            <div class="dash-side">
+              <div class="dash-nav-item active">Home</div>
+              <div class="dash-nav-item">Workouts</div>
+              <div class="dash-nav-item">Exercises</div>
+              <div class="dash-nav-item">Programs</div>
+              <div class="dash-nav-item">Progress</div>
+              <div class="dash-nav-item">Squads</div>
+              <div class="dash-nav-item">Profile</div>
+            </div>
+            <div class="dash-content">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+                <div>
+                  <h3 style="font-size:1.35rem;">Good morning, Alex</h3>
+                  <span class="muted" style="font-size:0.86rem;">Synced to Supabase · Offline cache ready</span>
+                </div>
+                <span class="chip chip-emerald">Week 6 · Consistency</span>
+              </div>
+              <div class="grid-3">
+                <div class="stat-chip"><small>Streak</small><strong class="emerald">14 days</strong></div>
+                <div class="stat-chip"><small>7-Day Volume</small><strong>24,680 kg</strong></div>
+                <div class="stat-chip"><small>Last Workout</small><strong>Lower A · 1d ago</strong></div>
+              </div>
+              <div class="card" style="background:linear-gradient(125deg, #142238, #141B2D); border-color:rgba(0,217,165,0.4); display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap;">
+                <div>
+                  <span class="chip chip-emerald" style="margin-bottom:8px;">TODAY'S ROUTINE</span>
+                  <h3 style="font-size:1.25rem;">Upper Body Power (Push Focus)</h3>
+                  <p class="muted" style="margin:4px 0 0; font-size:0.88rem;">5 exercises · 16 sets · Est. 55 min</p>
+                </div>
+                <a class="btn btn-primary" href="#step-5">Start Workout</a>
+              </div>
+              <div class="grid-2">
+                <div class="card">
+                  <h4 style="margin-bottom:10px;">Recent Activity</h4>
+                  <div style="display:flex; flex-direction:column; gap:8px; font-size:0.85rem;">
+                    <div style="display:flex; justify-content:space-between;"><span>Lower A (Squat PR)</span><span class="mono emerald">6,420 kg</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>Pull Hypertrophy</span><span class="mono">5,810 kg</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>Upper Push B</span><span class="mono">5,440 kg</span></div>
+                  </div>
+                </div>
+                <div class="card">
+                  <h4 style="margin-bottom:10px;">Recommended Programs</h4>
+                  <div style="display:flex; flex-direction:column; gap:8px; font-size:0.85rem;">
+                    <div style="display:flex; justify-content:space-between; align-items:center;"><span>5×5 Foundational Strength</span><span class="chip chip-indigo">3d/wk</span></div>
+                    <div style="display:flex; justify-content:space-between; align-items:center;"><span>Upper / Lower Hypertrophy</span><span class="chip chip-indigo">4d/wk</span></div>
+                    <div style="display:flex; justify-content:space-between; align-items:center;"><span>Minimalist Kettlebell</span><span class="chip chip-indigo">3d/wk</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 5: LIVE WORKOUT LOGGER -->
+      <section class="section" id="step-5">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 05 · 9:16 MOBILE PRIORITY · INTERACTIVE</span>
+            <h2>Live Workout Logger</h2>
+            <p>High-contrast gym-ready view with giant numeric inputs and full-width emerald Finish Set button. Try logging sets!</p>
+          </div>
+        </div>
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <div class="phone-body">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="chip chip-emerald mono" id="loggerProgress">Set 2 of 12</span>
+              <span class="mono muted" style="font-size:0.78rem;">REST 01:30</span>
+            </div>
+            <div>
+              <h3 style="font-size:1.35rem;">Barbell Bench Press</h3>
+              <p class="muted" style="font-size:0.8rem; margin:2px 0 0;">Primary: Pectorals · Prev best 82.5 kg × 8</p>
+            </div>
+            <div class="logger-input-row">
+              <div class="logger-box">
+                <label>Weight (kg)</label>
+                <div class="logger-val" id="valWeight">80</div>
+                <div class="stepper-row">
+                  <button class="stepper-btn" type="button" data-step="weight:-2.5">−</button>
+                  <button class="stepper-btn" type="button" data-step="weight:2.5">+</button>
+                </div>
+              </div>
+              <div class="logger-box">
+                <label>Reps</label>
+                <div class="logger-val" id="valReps">8</div>
+                <div class="stepper-row">
+                  <button class="stepper-btn" type="button" data-step="reps:-1">−</button>
+                  <button class="stepper-btn" type="button" data-step="reps:1">+</button>
+                </div>
+              </div>
+              <div class="logger-box">
+                <label>RPE</label>
+                <div class="logger-val" id="valRpe">8.0</div>
+                <div class="stepper-row">
+                  <button class="stepper-btn" type="button" data-step="rpe:-0.5">−</button>
+                  <button class="stepper-btn" type="button" data-step="rpe:0.5">+</button>
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-lg" id="finishSetBtn" type="button">Finish Set</button>
+            <div style="display:flex; flex-direction:column; gap:6px;" id="setHistory">
+              <div class="set-row"><span class="mono muted">Set 1</span><span class="mono" style="color:#fff;">80 kg × 8 · RPE 7.5</span><span class="emerald">✓</span></div>
+            </div>
+          </div>
+          <div style="padding:12px 14px; display:flex; gap:8px; border-top:1px solid var(--border-default); background:#0E1422;">
+            <button class="btn btn-ghost btn-sm" type="button" style="flex:1;">Skip Exercise</button>
+            <button class="btn btn-danger-outline btn-sm" type="button" style="flex:1;">End Workout</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 6: EXERCISE LIBRARY -->
+      <section class="section" id="step-6">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 06 · FILTERABLE CATALOG</span>
+            <h2>Exercise Library</h2>
+            <p>Search and filter pill chips for Muscle Group, Equipment, and Difficulty with 16:9 video thumbnails.</p>
+          </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:20px;">
+          <input id="exSearch" type="search" placeholder="Search exercises (e.g., Squat, Bench, Row)..." style="width:100%; max-width:440px; min-height:48px; background:var(--bg-surface); border:1px solid var(--border-default); border-radius:12px; padding:0 16px; color:#fff; font-size:0.95rem;" />
+          <div style="display:flex; gap:8px; flex-wrap:wrap;" id="exFilters">
+            <button class="chip chip-btn active" type="button" data-filter="All">All</button>
+            <button class="chip chip-btn" type="button" data-filter="Chest">Chest</button>
+            <button class="chip chip-btn" type="button" data-filter="Legs">Legs</button>
+            <button class="chip chip-btn" type="button" data-filter="Back">Back</button>
+            <button class="chip chip-btn" type="button" data-filter="Barbell">Barbell</button>
+            <button class="chip chip-btn" type="button" data-filter="Dumbbells">Dumbbells</button>
+            <button class="chip chip-btn" type="button" data-filter="Bodyweight">Bodyweight</button>
+          </div>
+        </div>
+        <div class="grid-3" id="exGrid"></div>
+      </section>
+
+      <!-- STEP 7: EXERCISE DETAIL -->
+      <section class="section" id="step-7">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 07 · 9:16 MOBILE + SVG MUSCLE MAP</span>
+            <h2>Exercise Detail</h2>
+            <p>Sticky video header, primary/secondary muscle chips, interactive Front/Back SVG muscle map, and form cues.</p>
+          </div>
+        </div>
+        <div class="grid-2" style="align-items:start;">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-body">
+              <div class="ex-thumb" style="margin-bottom:0;">
+                <div class="play-badge">▶</div>
+                <span class="chip" style="position:absolute; bottom:8px; right:8px; font-size:0.68rem;">01:12 Form Demo</span>
+              </div>
+              <h3 style="font-size:1.2rem;">Barbell Bench Press</h3>
+              <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                <span class="chip chip-emerald">Primary: Pectorals</span>
+                <span class="chip chip-indigo">Anterior Delts</span>
+                <span class="chip chip-indigo">Triceps</span>
+              </div>
+              <div class="card" style="padding:12px; text-align:center;">
+                <div style="display:flex; justify-content:center; gap:6px; margin-bottom:8px;">
+                  <button class="chip chip-btn active" type="button" id="mapFrontBtn">Front</button>
+                  <button class="chip chip-btn" type="button" id="mapBackBtn">Back</button>
+                </div>
+                <img id="muscleMapImg" src="../assets/svg/muscle-map-front.svg" alt="Anatomical Muscle Map" style="width:170px; height:auto; margin:0 auto; display:block;" />
+              </div>
+              <button class="btn btn-primary" type="button" style="width:100%;">Add to My Program</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3 style="margin-bottom:12px;">Execution &amp; Coaching Cues</h3>
+            <p class="muted" style="margin:0 0 14px;">Equipment: Barbell, Flat Bench, Rack · Difficulty: Intermediate</p>
+            <h4 style="font-size:0.95rem; margin-bottom:6px;">How To</h4>
+            <ul style="margin:0 0 16px; padding-left:18px; color:var(--text-body);">
+              <li>Retract shoulder blades and plant feet firmly on the floor.</li>
+              <li>Unrack with locked elbows directly over the shoulder joint.</li>
+              <li>Lower smoothly to mid-chest with elbows tucked ~45°.</li>
+              <li>Drive bar up and slightly back toward the eye line.</li>
+            </ul>
+            <h4 style="font-size:0.95rem; margin-bottom:6px; color:#F87171;">Common Mistakes</h4>
+            <ul style="margin:0; padding-left:18px; color:var(--text-body);">
+              <li>Flaring elbows out to 90° and shrugging shoulders.</li>
+              <li>Bouncing the barbell off the sternum or lifting hips off the bench.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 8: PROGRAM BUILDER -->
+      <section class="section" id="step-8">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 08 · DESKTOP TWO-PANE</span>
+            <h2>Program Builder</h2>
+            <p>Left pane searchable exercise list, right pane Mon–Sun calendar with sets/reps/weight slots, superset toggle, and visibility control.</p>
+          </div>
+        </div>
+        <div class="frame-desktop">
+          <div class="frame-chrome">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="chrome-url">fitforall.app/programs/builder</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; padding:16px 20px; border-bottom:1px solid var(--border-default); flex-wrap:wrap; gap:12px;">
+            <div>
+              <h3>4-Day Upper / Lower Hypertrophy</h3>
+              <span class="muted" style="font-size:0.82rem;">Drag exercises into any day slot · Indigo bar = Superset</span>
+            </div>
+            <div style="display:flex; gap:8px; align-items:center;">
+              <button class="chip chip-btn active" type="button" id="visBtn">Public Program</button>
+              <button class="btn btn-primary btn-sm" type="button" id="saveProgramBtn">Save Program</button>
+            </div>
+          </div>
+          <div class="builder-layout">
+            <div class="card" style="padding:14px; display:flex; flex-direction:column; gap:8px;">
+              <input type="text" placeholder="Search lifts..." style="background:var(--bg-canvas); border:1px solid var(--border-default); border-radius:10px; padding:8px 12px; color:#fff; font-size:0.84rem;" />
+              <div class="slot-card"><strong>Barbell Bench Press</strong><span class="slot-meta">Chest · Barbell · ⋮⋮ Drag</span></div>
+              <div class="slot-card"><strong>Back Squat</strong><span class="slot-meta">Legs · Barbell · ⋮⋮ Drag</span></div>
+              <div class="slot-card"><strong>Romanian Deadlift</strong><span class="slot-meta">Hinge · Barbell · ⋮⋮ Drag</span></div>
+              <div class="slot-card"><strong>Weighted Pull-Up</strong><span class="slot-meta">Back · Bodyweight · ⋮⋮ Drag</span></div>
+              <div class="slot-card"><strong>Dumbbell Lateral Raise</strong><span class="slot-meta">Delts · Dumbbells · ⋮⋮ Drag</span></div>
+            </div>
+            <div class="day-grid">
+              <div class="day-col"><div class="day-title">MON</div><div class="slot-card"><strong>Bench Press</strong><span class="slot-meta">4×6 · 80kg</span></div><div class="slot-card superset"><strong>DB Row</strong><span class="slot-meta">4×10 · Superset</span></div></div>
+              <div class="day-col"><div class="day-title">TUE</div><div class="slot-card"><strong>Back Squat</strong><span class="slot-meta">4×5 · 110kg</span></div><div class="slot-card"><strong>RDL</strong><span class="slot-meta">3×8 · 90kg</span></div></div>
+              <div class="day-col"><div class="day-title">WED</div><div class="muted" style="text-align:center; font-size:0.75rem; margin-top:42px;">Rest / Mobility</div></div>
+              <div class="day-col"><div class="day-title">THU</div><div class="slot-card"><strong>OHP</strong><span class="slot-meta">3×8 · 50kg</span></div><div class="slot-card superset"><strong>Pull-Up</strong><span class="slot-meta">3×8 · Superset</span></div></div>
+              <div class="day-col"><div class="day-title">FRI</div><div class="slot-card"><strong>Deadlift</strong><span class="slot-meta">3×5 · 140kg</span></div><div class="slot-card"><strong>Split Squat</strong><span class="slot-meta">3×10 · 22kg</span></div></div>
+              <div class="day-col"><div class="day-title">SAT</div><div class="muted" style="text-align:center; font-size:0.75rem; margin-top:42px;">Active Recovery</div></div>
+              <div class="day-col"><div class="day-title">SUN</div><div class="muted" style="text-align:center; font-size:0.75rem; margin-top:42px;">Rest Day</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 9: PROGRESS DASHBOARD -->
+      <section class="section" id="step-9">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 09 · ANALYTICS + OPEN DATA EXPORT</span>
+            <h2>Progress Dashboard</h2>
+            <p>StatCards, 90-day interactive trend chart with Volume / Max Weight / Reps toggles, sparklines, and JSON/CSV export.</p>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn-ghost btn-sm" type="button" data-toast="Exported workouts.json">Export JSON</button>
+            <button class="btn btn-ghost btn-sm" type="button" data-toast="Exported workouts.csv">Export CSV</button>
+          </div>
+        </div>
+        <div class="grid-4" style="margin-bottom:18px;">
+          <div class="card"><span class="muted" style="font-size:0.76rem;">Total Workouts</span><div class="mono" style="font-size:1.75rem; font-weight:700; color:#fff;">128</div></div>
+          <div class="card"><span class="muted" style="font-size:0.76rem;">Current Streak</span><div class="mono emerald" style="font-size:1.75rem; font-weight:700;">14 days</div></div>
+          <div class="card"><span class="muted" style="font-size:0.76rem;">All-Time Volume</span><div class="mono" style="font-size:1.75rem; font-weight:700; color:#fff;">412.8t</div></div>
+          <div class="card"><span class="muted" style="font-size:0.76rem;">Personal Best</span><div class="mono indigo" style="font-size:1.75rem; font-weight:700;">155 kg DL</div></div>
+        </div>
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
+            <h3 id="chartTitle">90-Day Training Volume (kg)</h3>
+            <div style="display:flex; gap:6px;" id="chartToggle">
+              <button class="chip chip-btn active" type="button" data-metric="volume">Volume</button>
+              <button class="chip chip-btn" type="button" data-metric="weight">Max Weight</button>
+              <button class="chip chip-btn" type="button" data-metric="reps">Reps</button>
+            </div>
+          </div>
+          <svg id="progressChart" viewBox="0 0 760 220" style="width:100%; height:auto; display:block;"></svg>
+        </div>
+      </section>
+
+      <!-- STEP 10: SQUADS / COMMUNITY -->
+      <section class="section" id="step-10">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 10 · FEED &amp; CHALLENGES</span>
+            <h2>Squads / Community</h2>
+            <p>Accountability groups, active monthly challenges with progress bars, and clean chronological workout feed.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <div><h4>5AM Barbell Club</h4><span class="muted" style="font-size:0.78rem;">42 members · Strength</span></div>
+              <button class="btn btn-primary btn-sm" type="button" data-join>Join</button>
+            </div>
+            <p class="muted" style="font-size:0.86rem; margin:0;">Daily early risers sharing squat form checks and PRs.</p>
+          </div>
+          <div class="card">
+            <span class="chip chip-indigo" style="margin-bottom:8px;">CHALLENGE · 18/20 DAYS</span>
+            <h4>Consistent 20 Sessions</h4>
+            <div class="progress-track" style="margin:10px 0 8px;"><div class="progress-fill" style="width:90%;"></div></div>
+            <span class="mono emerald" style="font-size:0.8rem;">90% complete · 2 sessions left</span>
+          </div>
+          <div class="card">
+            <h4 style="margin-bottom:10px;">Member Feed</h4>
+            <div style="font-size:0.85rem; display:flex; flex-direction:column; gap:10px;">
+              <div><strong style="color:#fff;">Maya R.</strong> logged <span class="emerald mono">Back Squat PR 95kg×5</span><div class="muted" style="font-size:0.74rem;">12m ago · 5AM Barbell Club</div></div>
+              <div><strong style="color:#fff;">Dev K.</strong> completed <span class="mono">Pull Day B (6,120kg)</span><div class="muted" style="font-size:0.74rem;">1h ago · Home Gym Builders</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 11: PROFILE & SETTINGS -->
+      <section class="section" id="step-11">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 11 · DATA OWNERSHIP &amp; THEME</span>
+            <h2>Profile &amp; Settings</h2>
+            <p>Full data portability, Dark/Light/System theme preview, workout reminder time picker, and safe account deletion.</p>
+          </div>
+        </div>
+        <div class="card profile-preview" id="profilePreview">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; margin-bottom:20px;">
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div style="width:58px; height:58px; border-radius:50%; background:linear-gradient(135deg,#00D9A5,#6366F1); display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-weight:700; font-size:1.3rem; color:#06201A;">AP</div>
+              <div>
+                <h3>Alex Patel</h3>
+                <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:4px;">
+                  <span class="chip chip-emerald">Hypertrophy</span>
+                  <span class="chip">Barbell</span>
+                  <span class="chip">Dumbbells</span>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex; gap:6px;" id="themeToggle">
+              <button class="chip chip-btn active" type="button" data-theme="dark">Dark</button>
+              <button class="chip chip-btn" type="button" data-theme="light">Light</button>
+              <button class="chip chip-btn" type="button" data-theme="system">System</button>
+            </div>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <h4 style="margin-bottom:8px;">Data Export</h4>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button class="btn btn-ghost btn-sm" type="button" data-toast="Downloaded JSON backup">JSON</button>
+                <button class="btn btn-ghost btn-sm" type="button" data-toast="Downloaded CSV backup">CSV</button>
+              </div>
+            </div>
+            <div class="card">
+              <h4 style="margin-bottom:8px;">Workout Reminder</h4>
+              <input type="time" value="07:00" style="min-height:38px; border-radius:10px; border:1px solid var(--border-default); background:var(--bg-canvas); color:#fff; padding:0 10px; font-family:var(--font-mono);" />
+            </div>
+            <div class="card" style="border-color:rgba(239,68,68,0.4);">
+              <h4 style="margin-bottom:8px; color:#F87171;">Danger Zone</h4>
+              <button class="btn btn-danger-outline btn-sm" type="button" data-toast="Confirmation modal required before deletion">Delete Account</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 12: EMPTY STATES & ILLUSTRATIONS -->
+      <section class="section" id="step-12">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 12 · CUSTOM VECTOR ILLUSTRATIONS</span>
+            <h2>Empty States &amp; Spot Illustrations</h2>
+            <p>Zero-gibberish dark-mode vector artwork matching exact hex tokens across every blank state.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card" style="text-align:center;">
+            <img src="../assets/svg/empty-first-log.svg" alt="Start your first log" style="width:100%; border-radius:12px; margin-bottom:12px;" />
+            <h4>Start your first log</h4>
+            <p class="muted" style="font-size:0.84rem; margin:4px 0 0;">assets/svg/empty-first-log.svg</p>
+          </div>
+          <div class="card" style="text-align:center;">
+            <img src="../assets/svg/empty-no-programs.svg" alt="No programs found" style="width:100%; border-radius:12px; margin-bottom:12px;" />
+            <h4>No programs found</h4>
+            <p class="muted" style="font-size:0.84rem; margin:4px 0 0;">assets/svg/empty-no-programs.svg</p>
+          </div>
+          <div class="card" style="text-align:center;">
+            <img src="../assets/svg/onboarding-equipment.svg" alt="Equipment onboarding spot" style="width:100%; border-radius:12px; margin-bottom:12px;" />
+            <h4>Equipment Selection</h4>
+            <p class="muted" style="font-size:0.84rem; margin:4px 0 0;">assets/svg/onboarding-equipment.svg</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 13: PWA ICONS & SPLASH -->
+      <section class="section" id="step-13">
+        <div class="section-head">
+          <div>
+            <span class="step-pill">STEP 13 · EXPORTED PNG ASSETS</span>
+            <h2>PWA Icons &amp; Splash Screen</h2>
+            <p>Production-ready PNG assets referenced by <code>manifest.webmanifest</code>.</p>
+          </div>
+          <div style="display:flex; gap:6px;" id="maskToggle">
+            <button class="chip chip-btn active" type="button" data-mask="circle">Circle</button>
+            <button class="chip chip-btn" type="button" data-mask="squircle">Squircle</button>
+            <button class="chip chip-btn" type="button" data-mask="square">Square</button>
+          </div>
+        </div>
+        <div class="grid-4" style="align-items:center;">
+          <div class="card" style="text-align:center;">
+            <img src="../assets/pwa/icon-192.png" alt="192x192 icon" style="width:96px; height:96px; border-radius:22px; margin:0 auto 12px; display:block;" />
+            <h4>icon-192.png</h4>
+            <span class="mono muted" style="font-size:0.75rem;">192 × 192 px</span>
+          </div>
+          <div class="card" style="text-align:center;">
+            <img src="../assets/pwa/icon-512.png" alt="512x512 icon" style="width:128px; height:128px; border-radius:28px; margin:0 auto 12px; display:block;" />
+            <h4>icon-512.png</h4>
+            <span class="mono muted" style="font-size:0.75rem;">512 × 512 px</span>
+          </div>
+          <div class="card" style="text-align:center;">
+            <div class="mask-frame circle" id="maskPreview"><img src="../assets/pwa/icon-maskable-512.png" alt="Maskable icon" /></div>
+            <h4>icon-maskable-512.png</h4>
+            <span class="mono muted" style="font-size:0.75rem;">Safe-zone adaptive</span>
+          </div>
+          <div class="card" style="text-align:center;">
+            <img src="../assets/pwa/splash-1170x2532.png" alt="Mobile splash screen" style="width:108px; border-radius:16px; border:1px solid var(--border-default); margin:0 auto 12px; display:block;" />
+            <h4>splash-1170x2532.png</h4>
+            <span class="mono muted" style="font-size:0.75rem;">9:16 Launch screen</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 14: SYSTEM ARCHITECTURE -->
+      <section class="section" id="step-14">
+        <div class="section-head">
+          <div>
+            <span class="step-pill indigo-pill">STEP 14 · 16:9 VECTOR DIAGRAM</span>
+            <h2>System Architecture Diagram</h2>
+            <p>React PWA on Vercel/Netlify, IndexedDB + React Query offline sync, Supabase backend, YouTube &amp; ExRx.net integrations.</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="../assets/svg/architecture-diagram.svg" target="_blank">Open Full SVG</a>
+        </div>
+        <div class="diagram-wrap"><img src="../assets/svg/architecture-diagram.svg" alt="FitForAll System Architecture Diagram" /></div>
+      </section>
+
+      <!-- STEP 15: DATABASE ERD -->
+      <section class="section" id="step-15">
+        <div class="section-head">
+          <div>
+            <span class="step-pill indigo-pill">STEP 15 · 16:9 CROW'S FOOT ERD</span>
+            <h2>Database ERD (PostgreSQL)</h2>
+            <p>Six core tables with emerald-highlighted primary keys, foreign keys, and client-generated UUIDs for offline sync.</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="../assets/svg/database-erd.svg" target="_blank">Open Full SVG</a>
+        </div>
+        <div class="diagram-wrap"><img src="../assets/svg/database-erd.svg" alt="FitForAll Database ERD" /></div>
+      </section>
+
+      <!-- STEP 16: API SEQUENCE DIAGRAM -->
+      <section class="section" id="step-16">
+        <div class="section-head">
+          <div>
+            <span class="step-pill indigo-pill">STEP 16 · 16:9 SEQUENCE TIMELINE</span>
+            <h2>API Flow Sequence Diagram</h2>
+            <p>Offline IndexedDB queue, online reconnect sync trigger, Supabase RLS policy check, and idempotent PostgreSQL write.</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="../assets/svg/api-sequence-diagram.svg" target="_blank">Open Full SVG</a>
+        </div>
+        <div class="diagram-wrap"><img src="../assets/svg/api-sequence-diagram.svg" alt="FitForAll API Flow Sequence Diagram" /></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast">Copied!</div>
+  <script src="app.js"></script>
+</body>
+</html>
